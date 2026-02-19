@@ -1,0 +1,7 @@
+GET http://localhost:5219/users
+
+###
+GET http://localhost:5219/users/0
+
+###
+
